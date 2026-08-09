@@ -1,0 +1,6 @@
+{
+  "Name": "File and folder Automation",
+  "ProjectType": "Process",
+  "Description": "File and folder Automation",
+  "MainFile": "Main.xaml"
+}
